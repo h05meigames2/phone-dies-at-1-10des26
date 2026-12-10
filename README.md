@@ -8,6 +8,8 @@ A deterministic Python 3.13 program (standard library only, no network) that wri
 
 > My phone died at 1% mid-text, so the group chat thinks my last words were 'on my wa—'.
 
+The line works because the battery cuts the message off mid-word: "on my wa—" is plainly the start of "on my way", so the reader completes it instantly while the group chat is left treating a truncated text as dramatic last words. The em dash does the dying for the phone — the sentence itself runs out of power.
+
 - Length: 86 characters (gate: 1–140 characters, single line, no leading/trailing whitespace — validated in code)
 - Run: `python3 main.py`
 - Output: `/output/entry.txt` (created if needed, mode 644), joke plus a trailing newline
